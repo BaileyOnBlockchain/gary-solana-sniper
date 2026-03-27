@@ -1,2 +1,5 @@
-# gary-solana-sniper
-Production Solana memecoin sniper — pump.fun detection, Jito MEV bundles, anti-rug filters, live Streamlit dashboard. Python + solders.
+A production-grade Solana sniper bot with a live Streamlit dashboard, built to detect and trade new pump.fun token launches in real time. Gary monitors the blockchain, filters rugs, executes buys via Jito MEV bundles, and tracks every position's P/L — all from a single dashboard you can run locally or on a VPS.
+When a new token launches on pump.fun, the window to get in early is measured in seconds. Gary automates the entire pipeline — detecting new mints by polling the pump.fun program on-chain, verifying them via bonding curve PDA derivation, fetching metadata in parallel from pump.fun API, DexScreener, and on-chain fallbacks, filtering potential rugs via creator supply checks and address blacklists, executing buys via Jito's MEV-protected block engine with dynamic tip calculation, and surfacing everything in a live dashboard with 1-second refresh.
+Built across 17 Python modules covering detection, trade execution, Jito bundle submission, analytics, token metadata resolution, advanced DEX monitoring (Raydium, Serum, Jupiter, Orca), ShredStream/SlotStream WebSocket feeds, and a full Streamlit dashboard with P/L tracking, win rate, profit factor, and cumulative chart.
+This is a snapshot of a larger project. The full codebase includes additional tooling not shown here. There's a lot more where this came from.
+Built by @BlockchainBail — part of the Cheshire Whales / OdenNetworkXR ecosystem.
